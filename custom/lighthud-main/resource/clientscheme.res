@@ -313,12 +313,11 @@
 		"RichText.SelectedTextColor"						"Gray"
 		"RichText.SelectedBgColor"							"Main"
 
-		"ScrollBar.Wide"									"6"
-		"ScrollBarButton.FgColor"							"Blank"
+		"ScrollBarButton.FgColor"							"TanDark"
 		"ScrollBarButton.BgColor"							"Blank"
-		"ScrollBarButton.ArmedFgColor"						"Blank"
+		"ScrollBarButton.ArmedFgColor"						"Main"
 		"ScrollBarButton.ArmedBgColor"						"Blank"
-		"ScrollBarButton.DepressedFgColor"					"Blank"
+		"ScrollBarButton.DepressedFgColor"					"Black"
 		"ScrollBarButton.DepressedBgColor"					"Blank"
 
 		"ScrollBarSlider.FgColor"							"TanDark"
@@ -420,7 +419,19 @@
 	{
 		"DamageFont"
 		{
-			"1" { "name" "Heebo Bold" "tall" "20" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "Surface-Medium" "tall" "30" "antialias" "1" "outline" "1" }
+		}
+		"Health-Ammo"
+		{
+			"1" { "name" "Surface-Medium" "tall" "50" "antialias" "1" }
+		}
+		"Ammo-Reserve"
+		{
+			"1" { "name" "Surface-Medium" "tall" "24" "antialias" "1" }
+		}
+		"Uber"
+		{
+			"1" { "name" "Surface-Medium" "tall" "50" "antialias" "1" "dropshadow" "1" }
 		}
 		"Default"
 		{
@@ -472,43 +483,39 @@
 		}
 		"HudFontMedium"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumSecondary"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumSmallBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmallSecondary"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
-		}
-		"HudFontMediumSmallShadow"
-		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "Surface-Medium" "tall" "18" "antialias" "1" }
 		}
 		"HudFontSmallishBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "16" "antialias" "1" }
 		}
 		"HudFontSmallishBoldShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "Surface-Medium" "tall" "16" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "antialias" "1" }
+			"1" { "name" "Surface-Medium" "tall" "14" "antialias" "1" }
 		}
 		"HudFontSmallBold"
 		{
@@ -1725,6 +1732,11 @@
 			"name" "Heebo Bold"
 		}
 		"2"
+		{
+			"font" "resource/fonts/surface.otf"
+			"name" "Surface-Medium"
+		}
+		"3"
 		{
 			"font" "resource/fonts/heeboicons.ttf"
 			"name" "Heebo Icons V2"

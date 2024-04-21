@@ -9,7 +9,7 @@
 		"ControlName"								"CExLabel"
 		"fieldName"									"AccountValue"
 		"xpos"										"cs-0.5"
-		"ypos"										"rs1-100"
+		"ypos"										"rs1-60"
 		"zpos"										"2"
 		"wide"										"100"
 		"tall"										"20"
@@ -18,7 +18,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
-		"font"										"HudFontSmallishBold"
+		"font"										"HudFontSmall"
 		"fgcolor"									"White"
 	}
 	"AccountValueShadow"
@@ -35,7 +35,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
-		"font"										"HudFontSmallishBold"
+		"font"										"HudFontSmall"
 		"fgcolor"									"LabelTransparent"
 		"pin_to_sibling"							"AccountValue"
 	}
