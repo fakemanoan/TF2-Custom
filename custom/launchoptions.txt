@@ -1,1 +1,1 @@
--novid -dxlevel 95 -refresh 120 -nojoy -nosteamcontroller -nohltv -particles 1 -precachefontchars
+-novid -refresh 180 -nojoy -nosteamcontroller -nohltv -particles 1 -precachefontchars -noquicktime
