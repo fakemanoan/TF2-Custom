@@ -4,7 +4,7 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"CurrencyGood"
-		"xpos"										"c-198"
+		"xpos"										"c-223"
 		"ypos"										"rs1-20"
 		"zpos"										"4"
 		"wide"										"100"
@@ -21,7 +21,7 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"CurrencyBad"
-		"xpos"										"c-198"
+		"xpos"										"c-223"
 		"ypos"										"rs1-20"
 		"zpos"										"4"
 		"wide"										"100"

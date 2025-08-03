@@ -2,8 +2,8 @@
 {
 	"Colors"
 	{
-		"White"												"230 235 240 255"
-		"OffWhite"											"230 235 240 255"
+		"White"												"225 220 220 255"
+		"OffWhite"											"225 220 220 255"
 		"DullWhite"											"0 0 0 255"
 		"Orange"											"243 155 83 255"
 		"TransparentBlack"									"0 0 0 0"
@@ -189,6 +189,8 @@
 	{
 		"Default"
 		{
+			"isproportional"								"only"
+
 			"1"
 			{
 				"name"										"Verdana"
@@ -226,10 +228,9 @@
 			"5"
 			{
 				"name"										"Verdana"
-				"tall"										"20"
+				"tall"										"8"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
-				"yres"										"1200 6000"
 				"antialias"									"1"
 			}
 		}
@@ -366,6 +367,8 @@
 
 		"ChatFont"
 		{
+			"isproportional"								"only"
+
 			"1"
 			{
 				"name"										"Verdana"
@@ -401,10 +404,9 @@
 			"5"
 			{
 				"name"										"Verdana"
-				"tall"										"22"
-				"weight"									"700"
-				"yres"										"1200 10000"
+				"tall"										"8"
 				"dropshadow"								"1"
+				"antialias"									"1"
 			}
 		}
 	}

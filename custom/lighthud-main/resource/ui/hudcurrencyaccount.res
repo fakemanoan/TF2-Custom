@@ -4,7 +4,7 @@
 	{
 		"ControlName"								"CExLabel"
 		"fieldName"									"Currency"
-		"xpos"										"c-198"
+		"xpos"										"c-223"
 		"ypos"										"rs1-2"
 		"zpos"										"3"
 		"wide"										"100"
