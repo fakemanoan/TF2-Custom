@@ -419,19 +419,23 @@
 	{
 		"DamageFont"
 		{
-			"1" { "name" "Surface-Medium" "tall" "21" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "surface_medium" "tall" "21" "antialias" "1" "dropshadow" "1" }
+		}
+		"DamageFontOL"
+		{
+			"1" { "name" "surface_medium" "tall" "21" "antialias" "1" "outline" "1" }
 		}
 		"Health-Ammo"
 		{
-			"1" { "name" "Surface-Medium" "tall" "50" "antialias" "1" }
+			"1" { "name" "surface_medium" "tall" "48" "antialias" "1" }
 		}
 		"Ammo-Reserve"
 		{
-			"1" { "name" "Surface-Medium" "tall" "24" "antialias" "1" }
+			"1" { "name" "surface_medium" "tall" "24" "antialias" "1" }
 		}
 		"Uber"
 		{
-			"1" { "name" "Surface-Medium" "tall" "50" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "surface_medium" "tall" "50" "antialias" "1" "dropshadow" "1" }
 		}
 		"Default"
 		{
@@ -1754,8 +1758,8 @@
 		}
 		"2"
 		{
-			"font" "resource/fonts/surface.otf"
-			"name" "Surface-Medium"
+			"font" "resource/fonts/surface_medium.otf"
+			"name" "surface_medium"
 		}
 		"3"
 		{

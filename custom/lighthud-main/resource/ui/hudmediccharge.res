@@ -83,9 +83,79 @@
 	//==================================================================================================================================================
 	// REMOVED ELEMENTS
 	//==================================================================================================================================================
-	"ChargeMeter"{"ControlName" "ContinuousProgressBar" "fieldName" "ChargeMeter" "xpos" "9999" "ypos" "9999" "wide" "0" "tall" "0" "visible" "0" "enabled" "0"}
-	"ChargeMeter1"{"ControlName" "ContinuousProgressBar" "fieldName" "ChargeMeter1" "xpos" "9999" "ypos" "9999" "wide" "0" "tall" "0" "visible" "0" "enabled" "0"}
-	"ChargeMeter2"{"ControlName" "ContinuousProgressBar" "fieldName" "ChargeMeter2" "xpos" "9999" "ypos" "9999" "wide" "0" "tall" "0" "visible" "0" "enabled" "0"}
-	"ChargeMeter3"{"ControlName" "ContinuousProgressBar" "fieldName" "ChargeMeter3" "xpos" "9999" "ypos" "9999" "wide" "0" "tall" "0" "visible" "0" "enabled" "0"}
-	"ChargeMeter4"{"ControlName" "ContinuousProgressBar" "fieldName" "ChargeMeter4" "xpos" "9999" "ypos" "9999" "wide" "0" "tall" "0" "visible" "0" "enabled" "0"}
+	"ChargeMeter"
+	{
+		"XPos"										"cs-0.5"
+		"YPos"										"r88"
+		"Wide"										"140"
+		"Tall"										"2"
+		"visible"									"1"
+		"enabled"									"1"
+	}
+	"ChargeMeter1"
+	{
+		"ControlName"								"ContinuousProgressBar"
+		"FieldName"									"ChargeMeter1"
+		"XPos"										"c-69"
+		"XPos_Minmode"								"c-51"
+		"YPos"										"r88"
+		"YPos_Minmode"								"c70"
+		"ZPos"										"2"
+		"Wide"										"34"
+		"Wide_Minmode"								"25"
+		"Tall"										"2"
+		"Visible"									"1"
+		"Enabled"									"1"
+	}
+	"ChargeMeter2"
+	{
+		"ControlName"								"ContinuousProgressBar"
+		"FieldName"									"ChargeMeter2"
+		"XPos"										"1"
+		"YPos"										"0"
+		"ZPos"										"2"
+		"Wide"										"34"
+		"Wide_Minmode"								"25"
+		"Tall"										"2"
+		"Visible"									"1"
+		"Enabled"									"1"
+
+		"Pin_To_Sibling"							"ChargeMeter1"
+		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
+		"Pin_To_Sibling_Corner"						"PIN_TOPRIGHT"
+	}
+	"ChargeMeter3"
+	{
+		"ControlName"								"ContinuousProgressBar"
+		"FieldName"									"ChargeMeter3"
+		"XPos"										"1"
+		"YPos"										"0"
+		"ZPos"										"2"
+		"Wide"										"34"
+		"Wide_Minmode"								"25"
+		"Tall"										"2"
+		"Visible"									"1"
+		"Enabled"									"1"
+
+		"Pin_To_Sibling"							"ChargeMeter2"
+		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
+		"Pin_To_Sibling_Corner"						"PIN_TOPRIGHT"
+	}
+	"ChargeMeter4"
+	{
+		"ControlName"								"ContinuousProgressBar"
+		"FieldName"									"ChargeMeter4"
+		"XPos"										"1"
+		"YPos"										"0"
+		"ZPos"										"2"
+		"Wide"										"35"
+		"Wide_Minmode"								"25"
+		"Tall"										"2"
+		"Visible"									"1"
+		"Enabled"									"1"
+
+		"Pin_To_Sibling"							"ChargeMeter3"
+		"Pin_Corner_To_Sibling"						"PIN_TOPLEFT"
+		"Pin_To_Sibling_Corner"						"PIN_TOPRIGHT"
+	}
 }
