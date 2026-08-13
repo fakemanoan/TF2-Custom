@@ -1,1 +1,1 @@
--novid -refresh 180 -nojoy -nosteamcontroller -nohltv -particles 1 -precachefontchars -noquicktime
+DXVK_CONFIG="d3d9.maxFrameLatency=1;dxgi.maxFrameLatency=1" %command% -novid -nojoy -nosteamcontroller -nohltv -particles 1 -refresh 120
